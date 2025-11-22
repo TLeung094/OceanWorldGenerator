@@ -1,0 +1,80 @@
+oceanworld:
+  profile: "balanced"
+
+  # 基礎高度設定
+  target_min: 18
+  target_max: 57
+  global_stretch: 1.18
+
+  ridge_weight: 0.50
+  ridge_sharp: 1.30
+  basin_weight: 0.42
+  basin_neg_mult: 1.35
+  basin_pos_mult: 0.35
+  edge_weight: 0.22
+  warp_strength: 14.0
+
+  enable_adaptive_detail: true
+  min_local_spread: 4
+  detail_inject_amount: 1.0
+  extreme_boost_amount: 0.55
+
+  enable_slabs: true
+  slope_slab_threshold: 0.25
+  shallow_slab_band: 18
+
+  # 全域預設（若 zones 未覆蓋）
+  eco:
+    coral_cluster_chance: 0.045
+    kelp_base_chance: 0.30
+    seagrass_extra_chance: 0.35
+    black_smoker_chance: 0.003
+    glow_patch_chance: 0.06
+    shallow_pit_chance: 0.012
+
+  # 區域型生態：每種 zone 的專屬機率（缺省則使用 eco）
+  zones:
+    tropical:
+      weight: 1.0
+      coral_cluster_chance: 0.09
+      kelp_base_chance: 0.18
+      seagrass_extra_chance: 0.55
+      black_smoker_chance: 0.002
+      glow_patch_chance: 0.05
+      shallow_pit_chance: 0.010
+
+    temperate:
+      weight: 1.0
+      coral_cluster_chance: 0.045
+      kelp_base_chance: 0.30
+      seagrass_extra_chance: 0.38
+      black_smoker_chance: 0.003
+      glow_patch_chance: 0.06
+      shallow_pit_chance: 0.012
+
+    cold:
+      weight: 1.0
+      coral_cluster_chance: 0.005
+      kelp_base_chance: 0.42
+      seagrass_extra_chance: 0.25
+      black_smoker_chance: 0.004
+      glow_patch_chance: 0.04
+      shallow_pit_chance: 0.010
+
+    volcanic:
+      weight: 1.0
+      coral_cluster_chance: 0.02
+      kelp_base_chance: 0.15
+      seagrass_extra_chance: 0.20
+      black_smoker_chance: 0.015   # 更高的噴口密度
+      glow_patch_chance: 0.08
+      shallow_pit_chance: 0.016
+
+    abyssal:
+      weight: 1.0
+      coral_cluster_chance: 0.00
+      kelp_base_chance: 0.08
+      seagrass_extra_chance: 0.10
+      black_smoker_chance: 0.010
+      glow_patch_chance: 0.12
+      shallow_pit_chance: 0.020
